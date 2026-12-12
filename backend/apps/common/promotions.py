@@ -1,0 +1,5 @@
+from decimal import Decimal
+
+ORDER_DISCOUNT_PERCENT = 50
+ORDER_DISCOUNT_RATE = Decimal(ORDER_DISCOUNT_PERCENT) / 100
+
