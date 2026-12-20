@@ -60,6 +60,13 @@ npm run build
 
 Backend tests can be run from `backend` with `python manage.py test`. The configured Oracle user must have permission to create the test database; otherwise, use a test settings configuration with an available database.
 
+## GitHub Pages deployment
+
+The GitHub Actions workflow publishes the frontend to:
+`https://123anjan.github.io/tastygo-food-delivery/`
+
+In the repository's **Settings → Secrets and variables → Actions → Variables**, add a `VITE_API_URL` variable containing the public base URL of a separately hosted Django API (for example, `https://api.example.com/api`). Configure that API to allow the Pages site in its CORS settings. GitHub Pages hosts only the static frontend; without a deployed API, menu loading, accounts, and order placement will not work online.
+
 ## Image attribution
 
 Food imagery is sourced from [TheMealDB](https://www.themealdb.com/) and [Unsplash](https://unsplash.com/license). Their respective terms and attribution requirements apply to those images.
